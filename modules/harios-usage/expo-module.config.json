@@ -1,0 +1,7 @@
+{
+  "name": "harios-usage",
+  "platforms": ["android"],
+  "android": {
+    "modules": ["expo.modules.hariousage.HariOSUsageModule"]
+  }
+}

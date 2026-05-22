@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "HariOS",
+    "slug": "harios-v0",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-dev-client",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "HariOS reads new screenshots to add them to your private timeline.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.harios.v0"
+    }
+  }
+}
